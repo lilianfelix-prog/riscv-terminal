@@ -25,3 +25,4 @@ RUN cd $APP_HOME/mini-rv32ima && make testdlimage
 WORKDIR $APP_HOME/mini-rv32ima/mini-rv32ima
 
 ENTRYPOINT ["./mini-rv32ima", "-f", "DownloadedImage"]
+
